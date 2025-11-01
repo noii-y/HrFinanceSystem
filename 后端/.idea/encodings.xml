@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-admin/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-admin/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-app/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-app/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-auth/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-auth/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-file/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-file/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-finance/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-finance/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-gateway/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-job/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-job/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-organization/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-organization/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-report/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-report/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-salary/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-salary/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-social/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/hr-finance-social/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/hr-finance-system/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

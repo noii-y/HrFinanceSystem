@@ -1,0 +1,174 @@
+$primary-color: #1e5eff; // 商务蓝主色
+$aside-width: 220px;
+$header-height: 56px;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans',
+    'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji', sans-serif;
+  color: #303133;
+  background: #ffffff;
+}
+
+/* 全局多彩主题变量（亮色） */
+:root {
+  /* Element Plus 主色扩展：提升整体色彩感知 */
+  --el-color-primary: #1e5eff;
+  --el-color-success: #2db17f;  /* 绿色更清爽 */
+  --el-color-warning: #ff9f43;  /* 橙色更温暖 */
+  --el-color-danger:  #ff5c5c;  /* 红色更明快 */
+  --el-color-info:    #6b8afd;  /* 信息蓝更柔和 */
+
+  /* 模块色板：用于图标、标签、小型强调色 */
+  --color-module-finance: #6b8afd;
+  --color-module-salary:  #2db17f;
+  --color-module-social:  #ff9f43;
+  --color-module-org:     #ff5c5c;
+  --color-module-report:  #a97df0;
+
+  /* 额外的彩色渐变与阴影（统一风格的小细节） */
+  --gradient-header: linear-gradient(90deg, rgba(30,94,255,.12), rgba(169,125,240,.12));
+  --gradient-aside:  linear-gradient(180deg, rgba(30,94,255,.10), rgba(45,177,127,.10));
+  --shadow-soft: 0 6px 20px rgba(30, 64, 175, 0.12);
+  --ring-accent: 0 0 0 3px rgba(30,94,255,.18);
+}
+
+.layout {
+  height: 100vh;
+}
+
+.aside {
+  border-right: 1px solid #e6e8eb;
+  width: $aside-width;
+  background: #ffffff;
+  position: relative;
+  /* 顶部彩色细条，提升视觉识别度 */
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--gradient-aside);
+  }
+}
+
+.header {
+  height: $header-height;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  border-bottom: 1px solid #e6e8eb;
+  background: #ffffff;
+  /* 头部轻度渐变，让页面不再单调 */
+  background-image: var(--gradient-header);
+  background-size: 100% 100%;
+}
+
+.main {
+  padding: 0; /* 贴住四周的栏：去掉主内容区内边距 */
+  overflow: auto; /* 让主内容自身成为滚动容器，便于分页粘底 */
+  /* 细腻的点缀背景：极轻的径向渐变，不影响可读性 */
+  background-image: radial-gradient(1200px 600px at 10% -10%, rgba(30,94,255,.06), transparent),
+                    radial-gradient(800px 400px at 90% -20%, rgba(45,177,127,.06), transparent);
+}
+
+/* 菜单图标高亮 */
+.el-menu-item.is-active .el-icon { color: var(--el-color-primary) }
+.el-menu-item .el-icon { color: #6b778c }
+
+/* 菜单项悬停与选中效果更商务化 */
+.el-menu-item:hover { background-color: #f2f6ff; }
+.el-menu-item.is-active { background-color: #ebf1ff; }
+
+/* 菜单文字与选中条微调 */
+.el-menu-item { color: #4a5568; }
+.el-menu-item.is-active { color: #1f2745; font-weight: 600; box-shadow: inset 3px 0 0 var(--el-color-primary); }
+.el-menu-item:hover { box-shadow: inset 3px 0 0 #cdd9ff; }
+
+/* 面包屑颜色与层级区分 */
+.el-breadcrumb { --breadcrumb-text: #4a5568; --breadcrumb-current: #2f3b53; }
+.el-breadcrumb__item .el-breadcrumb__inner { color: var(--breadcrumb-text); }
+.el-breadcrumb__item .el-breadcrumb__inner:hover { color: var(--el-color-primary); }
+.el-breadcrumb__item:last-child .el-breadcrumb__inner { color: var(--breadcrumb-current); font-weight: 600; }
+.el-breadcrumb__separator { color: #a0aec0; }
+
+/* 全局排版与卡片层次优化 */
+h1, h2, h3 { letter-spacing: .2px; }
+h2 { color: #1f2745; }
+h3 { color: #2f3b53; font-weight: 700; }
+.el-card__header { font-weight: 600; color: #2f3b53; }
+.el-card {
+  display: contents; /* 去壳：让卡片不再作为容器呈现 */
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.el-card__body { padding: 0; } /* 去除卡片默认内边距，内容全幅展示 */
+.el-card__header { padding: 0; } /* 标题区无额外内边距 */
+.el-card__header {
+  border-bottom: none;
+  background: transparent;
+}
+.el-card:hover { box-shadow: none; }
+
+/* 快捷导航卡片与数据卡片增加轻微彩色强调（继承模块色）*/
+.nav-card:hover { box-shadow: var(--shadow-soft); }
+.kpi-card:hover { box-shadow: var(--shadow-soft); }
+
+/* 图标色根据模块色板增强（在组件内已传入 color，此处为全局兜底）*/
+.icon-finance { color: var(--color-module-finance); }
+.icon-salary  { color: var(--color-module-salary); }
+.icon-social  { color: var(--color-module-social); }
+.icon-org     { color: var(--color-module-org); }
+.icon-report  { color: var(--color-module-report); }
+
+/* 暗色适配基础 */
+/* 全局暗色覆盖（统一所有页面） */
+.dark body { background: #0b1220; color: #cfd8e3; }
+.dark .aside { border-right-color: #1f2937; background: #0f172a; }
+.dark .header { border-bottom-color: #1f2937; background: #0b1220; color: #cfd8e3; background-image: linear-gradient(90deg, rgba(30,94,255,.08), rgba(169,125,240,.08)); }
+.dark .main { background: transparent; }
+
+/* 菜单暗色态 */
+.dark .el-menu-item { color: #c5ced9; }
+.dark .el-menu-item .el-icon { color: #9aa6b2; }
+.dark .el-menu-item:hover { background-color: #0d1a2f; box-shadow: inset 3px 0 0 #284b99; }
+.dark .el-menu-item.is-active { background-color: #0f1f3d; color: #e6edf6; box-shadow: inset 3px 0 0 var(--el-color-primary); }
+.dark .el-menu-item.is-active .el-icon { color: var(--el-color-primary); }
+
+/* 面包屑暗色态 */
+.dark .el-breadcrumb { --breadcrumb-text: #9aa6b2; --breadcrumb-current: #e6edf6; }
+.dark .el-breadcrumb__separator { color: #5b6775; }
+
+/* 暗色主题下的全局色板适配（降低饱和度与亮度）*/
+.dark :root {
+  --el-color-primary: #7493ff;
+  --el-color-success: #45c497;
+  --el-color-warning: #ffb66e;
+  --el-color-danger:  #ff8080;
+  --el-color-info:    #8fa3ff;
+}
+
+/* 底部栏暗色适配：保持简洁、与主内容紧密相连 */
+.dark .layout .footer { background: #0b1220; border-top-color: #1f2937; }
+
+/* 统一页面内容间距（避免过于紧密）*/
+.main .el-form { margin-bottom: 8px; }
+.main .el-table { margin-bottom: 8px; }
+
+/* 分页粘底，紧贴底部栏上方，保留极小间距 */
+.main .el-pagination {
+  position: sticky;
+  bottom: 8px; /* 与底部栏之间约 8px 的视觉间距 */
+  margin-top: 6px !important; /* 减小顶部空隙 */
+  padding: 6px 16px 6px 0; /* 右侧对齐视觉更稳 */
+  background: transparent;
+  z-index: 5;
+}
+/* 覆盖包裹分页的内联 margin-top，统一小间距（现代浏览器支持）*/
+.main div:has(> .el-pagination) {
+  margin-top: 6px !important;
+  padding-right: 16px;
+}
+.dark .main .el-pagination { background: transparent; }

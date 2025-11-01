@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: hr-finance-auth
+  datasource:
+    url: jdbc:mysql://localhost:3306/hr-finance-system?useSSL=false&serverTimezone=UTC
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  redis:
+    host: localhost
+    port: 6379
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/hr_finance_logs
+server:
+  port: 8081

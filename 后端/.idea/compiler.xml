@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="hr-finance-auth" />
+        <module name="hr-finance-common" />
+        <module name="hr-finance-finance" />
+        <module name="hr-finance-report" />
+        <module name="hr-finance-organization" />
+        <module name="hr-finance-salary" />
+        <module name="hr-finance-app" />
+        <module name="hr-finance-social" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="hr-finance-admin" target="1.8" />
+      <module name="hr-finance-file" target="1.8" />
+      <module name="hr-finance-gateway" target="1.8" />
+      <module name="hr-finance-job" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

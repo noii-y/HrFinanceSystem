@@ -1,0 +1,11 @@
+com\noy\hr\finance\file\controller\FileController.class
+com\noy\hr\finance\config\MybatisPlusConfig.class
+com\noy\hr\finance\dashboard\dto\RecentActionDTO.class
+com\noy\hr\finance\file\MinioConfig.class
+com\noy\hr\finance\file\FileService.class
+com\noy\hr\finance\dashboard\service\DashboardService.class
+com\noy\hr\finance\job\DemoJob.class
+com\noy\hr\finance\Application.class
+com\noy\hr\finance\dashboard\controller\DashboardController.class
+com\noy\hr\finance\dashboard\dto\DashboardOverviewDTO.class
+com\noy\hr\finance\file\MinioProperties.class

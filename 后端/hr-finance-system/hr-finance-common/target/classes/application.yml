@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: hr-finance-common
+server:
+  port: 8090
